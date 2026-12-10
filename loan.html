@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출이자 계산기 — 원리금균등·원금균등·만기일시 상환표</title>
+<meta name="description" content="대출 원금과 금리, 기간을 입력하면 월 상환액과 총이자를 계산하고 회차별 상환 스케줄을 표로 보여줍니다. 원리금균등·원금균등·만기일시 방식을 비교할 수 있습니다.">
+<meta name="author" content="생활금융 계산기 편집팀">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://honeylife77.github.io/loan.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활금융 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대출이자 계산기 — 원리금균등·원금균등·만기일시 상환표">
+<meta property="og:description" content="대출 원금과 금리, 기간을 입력하면 월 상환액과 총이자를 계산하고 회차별 상환 스케줄을 표로 보여줍니다. 원리금균등·원금균등·만기일시 방식을 비교할 수 있습니다.">
+<meta property="og:url" content="https://honeylife77.github.io/loan.html">
+<meta property="og:image" content="https://honeylife77.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="생활금융 계산기 — 2026년 기준 퇴직금·실수령액·실업급여 계산">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="대출이자 계산기 — 원리금균등·원금균등·만기일시 상환표">
+<meta name="twitter:description" content="대출 원금과 금리, 기간을 입력하면 월 상환액과 총이자를 계산하고 회차별 상환 스케줄을 표로 보여줍니다. 원리금균등·원금균등·만기일시 방식을 비교할 수 있습니다.">
+<meta name="theme-color" content="#0b2447">
+<meta name="format-detection" content="telephone=no">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8474406720389792" crossorigin="anonymous"></script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "대출이자 계산기", "url": "https://honeylife77.github.io/loan.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "ko-KR", "description": "대출 원금과 금리, 기간을 입력하면 월 상환액과 총이자를 계산하고 회차별 상환 스케줄을 표로 보여줍니다. 원리금균등·원금균등·만기일시 방식을 비교할 수 있습니다.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "생활금융 계산기"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://honeylife77.github.io/"}, {"@type": "ListItem", "position": 2, "name": "계산기"}, {"@type": "ListItem", "position": 3, "name": "대출이자 계산기", "item": "https://honeylife77.github.io/loan.html"}]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="생활금융 계산기 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 18V6h4l4 6 4-6h4v12h-3.4v-7L12 17l-4.6-6v7H4z" fill="#34d399"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">생활금융 계산기</span>
+        <span class="brand-sub">2026 기준</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a class="nav-link" href="index.html">홈</a>
+      <details class="dropdown">
+        <summary>계산기 <span class="dropdown-caret" aria-hidden="true"></span></summary>
+        <div class="dropdown-panel">
+          <a href="salary.html"><span class="di" aria-hidden="true">💰</span><span>4대보험·실수령액 계산기<small>연봉·월급에서 4대보험과 소득세를 빼고 통장에 들어오는 금액을 계산합니다.</small></span></a>
+          <a href="severance.html"><span class="di" aria-hidden="true">📄</span><span>퇴직금 계산기<small>평균임금과 재직일수로 퇴직금을 계산하고 퇴직소득세까지 확인합니다.</small></span></a>
+          <a href="weekly-allowance.html"><span class="di" aria-hidden="true">🧾</span><span>주휴수당·알바 급여 계산기<small>시급과 근무시간으로 주휴수당, 주급, 월급을 한 번에 계산합니다.</small></span></a>
+          <a href="unemployment.html"><span class="di" aria-hidden="true">🛟</span><span>실업급여 계산기<small>2026년 상한액·하한액과 소정급여일수로 받을 수 있는 금액을 계산합니다.</small></span></a>
+          <a href="loan.html"><span class="di" aria-hidden="true">🏦</span><span>대출이자 계산기<small>원리금균등·원금균등·만기일시 상환액과 회차별 스케줄을 계산합니다.</small></span></a>
+          <a href="housing-score.html"><span class="di" aria-hidden="true">🏠</span><span>주택청약 가점 계산기<small>무주택기간·부양가족·청약통장 가입기간으로 84점 만점 가점을 계산합니다.</small></span></a>
+        </div>
+      </details>
+      <a class="nav-link" href="guide-year-end-tax.html">가이드</a>
+      <a class="nav-link" href="about.html">사이트 소개</a>
+      <a class="nav-cta" href="salary.html">실수령액 계산</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <div class="wrap">
+      <div class="mobile-group">
+        <h3>계산기</h3>
+        <a href="salary.html">4대보험·실수령액 계산기</a>
+        <a href="severance.html">퇴직금 계산기</a>
+        <a href="weekly-allowance.html">주휴수당·알바 급여 계산기</a>
+        <a href="unemployment.html">실업급여 계산기</a>
+        <a href="loan.html">대출이자 계산기</a>
+        <a href="housing-score.html">주택청약 가점 계산기</a>
+      </div>
+      <div class="mobile-group">
+        <h3>가이드</h3>
+        <a href="guide-year-end-tax.html">연말정산</a>
+        <a href="guide-4-insurance.html">4대보험</a>
+        <a href="guide-severance-tax.html">퇴직소득세</a>
+        <a href="guide-loan-types.html">대출 상환방식</a>
+      </div>
+      <div class="mobile-group">
+        <h3>사이트</h3>
+        <a href="about.html">사이트 소개</a>
+        <a href="contact.html">문의</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관·면책</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<nav class="wrap breadcrumbs" aria-label="현재 위치"><a href="index.html">홈</a><span class="sep">/</span><span>계산기</span><span class="sep">/</span><span>대출이자 계산기</span></nav>
+<section class="wrap">
+  <div class="page-head">
+    <div class="kicker">계산기 · 대출</div>
+    <h1>대출이자·상환 스케줄 계산기</h1>
+    <p class="lead">원금과 금리, 기간을 넣으면 월 상환액과 총이자를 계산하고 회차별 원금·이자·잔액을 표로 보여 드립니다. 세 가지 상환방식을 바꿔 비교해 보세요.</p>
+    <div class="meta-line">
+      <span class="badge em">회차별 상환표</span>
+      <span class="badge">원리금균등·원금균등·만기일시</span>
+      <span class="badge">DSR 확인</span>
+      <span class="updated">최종 확인 2026-12-10</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:8px">
+  <div class="calc">
+    <div class="panel">
+      <div class="panel-head">
+        <span class="ph-ico" aria-hidden="true">🏦</span>
+        <h2>대출 조건 입력</h2>
+        <span class="ph-note">원 단위</span>
+      </div>
+      <div class="panel-body">
+        <form id="loan-form" novalidate autocomplete="off">
+          <div class="field" id="f-principal">
+            <label for="principal">대출 원금</label>
+            <div class="input-wrap"><input type="text" inputmode="numeric" id="principal" value="300,000,000" placeholder="300,000,000"><span class="unit">원</span></div>
+            <p class="hint">실제로 빌리는 금액입니다. 취득세·중개보수 등 부대비용은 제외하세요.</p>
+            <p class="error" id="e-principal">대출 원금을 입력해 주세요.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field" id="f-rate">
+              <label for="rate">연 이자율</label>
+              <div class="input-wrap"><input type="number" id="rate" value="4.2" min="0" max="30" step="0.01"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="term">상환 기간</label>
+              <div class="input-wrap"><input type="number" id="term" value="30" min="1" max="50" step="1"><span class="unit" id="term-unit">년</span></div>
+              <div class="segmented segmented-sm" role="group" aria-label="기간 단위" style="margin-top:8px">
+                <label><input type="radio" name="termunit" value="year" checked><span>년</span></label>
+                <label><input type="radio" name="termunit" value="month"><span>개월</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">상환 방식</span>
+            <div class="segmented" role="group" aria-label="상환 방식">
+              <label><input type="radio" name="method" value="equal" checked><span>원리금균등</span></label>
+              <label><input type="radio" name="method" value="principal"><span>원금균등</span></label>
+              <label><input type="radio" name="method" value="bullet"><span>만기일시</span></label>
+            </div>
+            <p class="hint" id="method-hint">매달 원금과 이자를 합한 금액이 같습니다. 가장 일반적인 방식입니다.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="grace">거치 기간 <span class="opt">선택</span></label>
+              <div class="input-wrap"><input type="number" id="grace" value="0" min="0" max="120" step="1"><span class="unit">개월</span></div>
+            </div>
+            <div class="field">
+              <label for="income">연소득 <span class="opt">DSR</span></label>
+              <div class="input-wrap"><input type="text" inputmode="numeric" id="income" value="" placeholder="50,000,000"><span class="unit">원</span></div>
+            </div>
+          </div>
+          <p class="hint" style="margin:-8px 0 16px">연소득을 넣으면 이 대출의 DSR(총부채원리금상환비율)을 함께 계산합니다. 은행권 기준 40%를 넘으면 한도가 줄어듭니다.</p>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">상환액 계산하기</button>
+            <button class="btn btn-outline" type="reset">초기화</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="panel result-panel" aria-live="polite">
+      <div class="result-hero">
+        <div class="rl" id="out-pay-label">월 상환액 (첫 달)</div>
+        <div class="rv" id="out-pay">0<span class="won">원</span></div>
+        <div class="rs" id="out-sub">원리금균등 · 30년</div>
+      </div>
+      <div class="result-body">
+        <div class="bar-stack" aria-hidden="true">
+          <span class="b1" id="bar-principal" style="width:60%"></span>
+          <span class="b2" id="bar-interest" style="width:40%"></span>
+        </div>
+        <div class="legend">
+          <span><i style="background:var(--navy-3)"></i>원금 <strong id="lg-principal">0원</strong></span>
+          <span><i style="background:#34d399"></i>총 이자 <strong id="lg-interest">0원</strong></span>
+        </div>
+
+        <div class="stat-grid" style="margin-top:18px">
+          <div class="stat"><div class="k">총 이자</div><div class="v" id="out-interest">0<small>원</small></div></div>
+          <div class="stat"><div class="k">총 상환액</div><div class="v" id="out-total">0<small>원</small></div></div>
+          <div class="stat"><div class="k">마지막 회차</div><div class="v" id="out-last">0<small>원</small></div></div>
+          <div class="stat em"><div class="k" id="dsr-label">DSR</div><div class="v" id="out-dsr">-</div></div>
+        </div>
+
+        <div class="breakdown">
+          <div class="bd-row"><span class="k"><span class="dot" aria-hidden="true"></span>상환 개월 수</span><span class="v" id="out-months">0개월</span></div>
+          <div class="bd-row"><span class="k"><span class="dot" aria-hidden="true"></span>거치 기간</span><span class="v" id="out-grace">0개월</span></div>
+          <div class="bd-row"><span class="k"><span class="dot" aria-hidden="true"></span>1년간 원리금 상환액</span><span class="v" id="out-year1">0원</span></div>
+          <div class="bd-row total"><span class="k">원금 대비 이자 비율</span><span class="v" id="out-ratio">0%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:24px">
+  <div class="panel">
+    <div class="panel-head">
+      <span class="ph-ico" aria-hidden="true">📊</span>
+      <h2>회차별 상환 스케줄</h2>
+      <span class="ph-note" id="schedule-note">1~12회차</span>
+    </div>
+    <div class="panel-body" style="padding-top:12px">
+      <div class="table-wrap scroll-y">
+        <table class="data" id="schedule-table">
+          <thead><tr><th>회차</th><th>상환액</th><th>원금</th><th>이자</th><th>남은 원금</th></tr></thead>
+          <tbody id="schedule-body">
+            <tr><td colspan="5" style="text-align:center;color:var(--muted)">계산하면 표가 채워집니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+        <button class="btn btn-outline btn-sm" type="button" id="show-all">전체 회차 보기</button>
+        <button class="btn btn-outline btn-sm" type="button" id="download-csv">CSV로 저장</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="padding-top:0">
+  <div class="wrap">
+    <div class="layout-side">
+      <article class="prose">
+        <h2>세 가지 상환방식, 무엇이 다른가</h2>
+        <p>
+          같은 금리, 같은 기간이라도 <strong>원금을 언제 갚는지</strong>에 따라 매달 나가는 돈과 총이자가 달라집니다.
+          대출을 받을 때 가장 먼저 비교해야 할 지점입니다.
+        </p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>방식</th><th>월 상환액</th><th>총이자(3억·4.2%·30년)</th><th>특징</th></tr></thead>
+            <tbody>
+              <tr><td>원리금균등</td><td>매달 같음(약 147만 원)</td><td>약 2억 2,814만 원</td><td>초기 부담이 낮고 계획 세우기 쉬움</td></tr>
+              <tr><td>원금균등</td><td>첫 달 약 188만 원 → 마지막 약 84만 원</td><td>약 1억 8,952만 원</td><td>총이자가 가장 적지만 초반 부담 큼</td></tr>
+              <tr><td>만기일시</td><td>이자 약 105만 원만</td><td>약 3억 7,800만 원</td><td>만기에 원금 전액 상환 필요</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>원리금균등</strong>은 매달 같은 금액을 내므로 가계 계획을 세우기 쉽습니다. 대신 초기에는 이자 비중이 높아
+          원금이 천천히 줄고, 총이자는 원금균등보다 많습니다.
+        </p>
+        <p>
+          <strong>원금균등</strong>은 원금을 균등하게 나눠 갚고 남은 원금에 이자를 붙입니다. 원금이 빨리 줄어 총이자가 가장 적지만,
+          첫 달 상환액이 가장 큽니다. 소득이 안정적이고 여유가 있다면 유리합니다.
+        </p>
+        <p>
+          <strong>만기일시</strong>는 만기까지 이자만 내다가 마지막에 원금을 한꺼번에 갚습니다. 총이자가 가장 많고,
+          만기에 목돈을 마련해야 하는 부담이 있습니다. 주로 단기 전세자금대출이나 기업 운전자금에 쓰입니다.
+        </p>
+
+        <h2>이자는 어떻게 계산되나</h2>
+        <p>
+          매달 이자는 <strong>남은 원금 × 연이율 ÷ 12</strong>입니다. 원금을 갚을수록 이자가 줄어드는 구조이므로,
+          같은 금리라도 원금을 일찍 갚는 방식이 총이자를 줄입니다. 중도상환수수료(보통 상환액의 0.7~1.4%, 3년 경과 시 면제)를
+          고려하면 무조건 일찍 갚는 것이 유리하지는 않습니다.
+        </p>
+
+        <h2>2026년 대출 규제 — DSR과 LTV</h2>
+        <p>
+          <strong>DSR(총부채원리금상환비율)</strong>은 모든 가계대출의 1년 원리금 상환액을 연소득으로 나눈 값입니다.
+          은행권은 40%, 2금융권은 50%가 한도이고, 총대출액이 1억 원을 넘으면 적용됩니다.
+          여기에 <strong>스트레스 DSR</strong>이 붙어, 한도 계산 시 실제 금리에 가산금리를 더합니다.
+          2026년 하반기 기준 수도권·규제지역 주택담보대출은 3.0%, 그 밖의 지역 주담대는 0.75%,
+          신용대출·기타대출은 1.5%(신용대출은 잔액 1억 원 초과 시)입니다.
+        </p>
+        <p>
+          <strong>LTV(담보인정비율)</strong>는 집값 대비 대출 가능 비율입니다. 규제지역 무주택자는 40%,
+          비규제지역은 70% 수준이며, 서민·실수요자와 생애최초 구입자는 더 높은 비율이 적용될 수 있습니다.
+          실제 한도는 DSR 금액과 LTV 금액 중 <strong>낮은 쪽</strong>으로 정해집니다.
+        </p>
+        <div class="callout warn">
+          <span class="ci" aria-hidden="true">⚠️</span>
+          <div><p>이 계산기의 DSR은 이 대출 하나만 반영한 값입니다. 이미 가진 신용대출·마이너스통장·자동차할부가 있다면 모두 합산해야 실제 DSR이 나옵니다.</p></div>
+        </div>
+
+        <h2>금리 유형도 확인하세요</h2>
+        <ul>
+          <li><strong>고정금리</strong> — 만기까지 금리가 변하지 않아 상환액을 예측할 수 있습니다. 대신 변동금리보다 초기 금리가 높은 경우가 많습니다.</li>
+          <li><strong>변동금리</strong> — 기준금리에 연동되어 6개월·1년마다 바뀝니다. 금리가 오르면 상환 부담이 커집니다.</li>
+          <li><strong>혼합형·주기형</strong> — 일정 기간 고정 후 변동으로 전환됩니다. 스트레스 DSR도 고정기간 비중에 따라 차등 적용됩니다.</li>
+        </ul>
+
+        <div class="source-box">
+          <h3>적용 기준 및 출처</h3>
+          <ul>
+            <li>적용 기준일: 2026년 12월 10일 · 계산은 원리금균등·원금균등·만기일시 표준 공식과 월 단위 이자 계산을 사용합니다.</li>
+            <li>DSR: 은행권 40%·2금융권 50% — 금융위원회 가계대출 관리 방안</li>
+            <li>스트레스 DSR 3단계: 수도권·규제지역 주담대 3.0%, 지방 주담대 0.75%, 신용대출 1.5% — 금융위원회 행정지도(2026.7.1.~12.31.)</li>
+            <li>LTV: 규제지역 무주택자 40% — 2025.10.15. 대책 및 금융위원회 FAQ</li>
+            <li>실제 금리·수수료·한도는 금융회사 심사에 따라 달라지며, 이 결과는 참고용입니다.</li>
+          </ul>
+        </div>
+      </article>
+
+      <aside class="side">
+        <div class="toc">
+          <h3>이 페이지 목차</h3>
+          <ol>
+            <li><a href="#top">계산기</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+            <li><a href="guide-loan-types.html">상환방식·대출 규제 가이드</a></li>
+            <li><a href="housing-score.html">청약가점 계산</a></li>
+          </ol>
+        </div>
+        <div class="callout" style="display:block">
+          <p style="font-size:13px;margin:0">3억·4.2%·30년이면 원금균등이 원리금균등보다 총이자가 약 <strong>3,861만 원</strong> 적습니다.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="font-size:21px;margin-bottom:6px">자주 묻는 질문</h2>
+    <div class="faq" id="faq">
+      <details>
+        <summary>중도상환하면 이자가 얼마나 줄어드나요?</summary>
+        <div class="a"><p>남은 원금과 남은 기간에 해당하는 이자가 줄어듭니다. 원리금균등은 초반에 이자 비중이 커서 일찍 갚을수록 효과가 큽니다. 다만 중도상환수수료(상환액의 0.7~1.4%, 3년 경과 시 면제가 일반적)를 함께 계산해야 실제 이득을 알 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>거치기간을 두면 무엇이 달라지나요?</summary>
+        <div class="a"><p>거치기간에는 원금을 갚지 않고 이자만 냅니다. 당장 부담은 줄지만 그만큼 원금이 줄지 않아 총이자가 늘어납니다. 예를 들어 1년 거치를 두면 총이자가 수백만 원 늘어날 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>DSR 40%면 연봉 5,000만 원에 얼마까지 빌릴 수 있나요?</summary>
+        <div class="a"><p>연간 원리금 상환액이 2,000만 원을 넘지 않아야 합니다. 4.2%·30년 원리금균등이라면 1억 원당 연 상환액이 약 587만 원이므로, 단순 계산으로 약 3억 4천만 원 수준입니다. 여기에 스트레스 금리와 기존 대출, LTV가 함께 적용되어 실제 한도는 더 낮아질 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>변동금리인데 계산기에 고정 금리를 넣어도 되나요?</summary>
+        <div class="a"><p>현재 금리로 계산한 결과입니다. 금리가 오르면 월 상환액이 늘어나므로, 금리 상승 가능성을 감안해 1~2%p 높은 금리로도 한 번 계산해 보시길 권합니다. 스트레스 DSR이 한도 심사에 가산금리를 더하는 이유도 같습니다.</p></div>
+      </details>
+      <details>
+        <summary>CSV로 저장한 표는 어디에 쓰나요?</summary>
+        <div class="a"><p>엑셀이나 구글 스프레드시트에서 열어 상환 계획을 세우거나, 금융회사 상담 시 비교 자료로 쓸 수 있습니다. 파일은 브라우저에서 바로 만들어지며 서버로 전송되지 않습니다.</p></div>
+      </details>
+    </div>
+
+    <h2 style="font-size:18px;margin:32px 0 12px">함께 보면 좋은 페이지</h2>
+    <div class="related">
+      <a href="guide-loan-types.html"><span class="rt">대출 상환방식 가이드</span><span class="rd">총이자 비교와 DSR·LTV</span></a>
+      <a href="housing-score.html"><span class="rt">청약가점 계산기</span><span class="rd">내 집 마련 첫 단계</span></a>
+      <a href="salary.html"><span class="rt">실수령액 계산기</span><span class="rd">상환 여력 확인</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" style="text-decoration:none">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 18V6h4l4 6 4-6h4v12h-3.4v-7L12 17l-4.6-6v7H4z" fill="#34d399"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">생활금융 계산기</span>
+          <span class="brand-sub" style="color:#7d94b3">2026 기준</span>
+        </span>
+      </a>
+      <p>월급, 퇴직금, 실업급여, 대출, 청약까지. 매일 쓰는 돈 계산을 2026년 법령과 요율로 정확하게 계산합니다.</p>
+    </div>
+    <div class="footer-col">
+      <h4>계산기</h4>
+      <a href="salary.html">4대보험·실수령액 계산기</a>
+      <a href="severance.html">퇴직금 계산기</a>
+      <a href="weekly-allowance.html">주휴수당·알바 급여 계산기</a>
+      <a href="unemployment.html">실업급여 계산기</a>
+      <a href="loan.html">대출이자 계산기</a>
+      <a href="housing-score.html">주택청약 가점 계산기</a>
+    </div>
+    <div class="footer-col">
+      <h4>가이드</h4>
+      <a href="guide-year-end-tax.html">연말정산</a>
+      <a href="guide-4-insurance.html">4대보험</a>
+      <a href="guide-severance-tax.html">퇴직소득세</a>
+      <a href="guide-loan-types.html">대출 상환방식</a>
+    </div>
+    <div class="footer-col">
+      <h4>사이트</h4>
+      <a href="about.html">사이트 소개</a>
+      <a href="contact.html">문의 안내</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관·면책</a>
+      <a href="sitemap.xml">사이트맵</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      생활금융 계산기의 모든 계산 결과는 입력값을 바탕으로 한 참고용 추정치이며, 법적·세무적 효력이 없습니다.
+      실제 금액은 근로계약, 취업규칙, 금융회사 약관, 세법 해석에 따라 달라질 수 있으므로 중요한 결정 전에는
+      고용노동부(1350), 국세청(126), 금융감독원(1332), 청약홈 등 공식 기관의 확인을 받으시기 바랍니다.
+      본 사이트는 2026년 12월 기준 법령·고시를 반영했으며, 이후 제도 변경은 반영되지 않을 수 있습니다.
+    </p>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> 생활금융 계산기. All rights reserved.</span>
+      <span>제작·운영: 생활금융 계산기 편집팀 · <a href="contact.html" style="color:#9db3ce">문의</a></span>
+    </div>
+  </div>
+</footer>
+<script src="js/app.js" defer></script>
+<script src="js/kr-tax.js" defer></script>
+<script src="js/calc-loan.js" defer></script>
+</body>
+</html>
